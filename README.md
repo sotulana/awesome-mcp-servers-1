@@ -260,6 +260,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/fathom/9187FF" height="14"/> [Fathom Analytics](https://github.com/mackenly/mcp-fathom-analytics) - Access Fathom Analytics data and reports about your sites
 - <img src="https://static.xx.fbcdn.net/rsrc.php/y9/r/tL_v571NdZ0.svg" height="14"/> [Facebook Ads](https://github.com/gomarble-ai/facebook-ads-mcp-server) - MCP server acting as an interface to the Facebook Ads, enabling programmatic access to Facebook Ads data and management features.
 - <img src="https://img.icons8.com/?size=48&id=ui4CTPMMDCFh&format=png" height="14"/> [Google Ads](https://github.com/gomarble-ai/google-ads-mcp-server) - MCP server acting as an interface to the Google Ads, enabling programmatic access to Google Ads data and management features.
+- <img src="https://www.frase.io/favicon.ico" height="14"/> [Frase](https://github.com/frase-io/mcp-server)<sup><sup>⭐</sup></sup> - Official Frase MCP server (remote OAuth 2.1 at https://next.frase.io/api/mcp and local stdio) for SEO, GEO, AI visibility tracking across ChatGPT/Perplexity/Claude/Gemini/Google AI, content optimization, publish-gate rule checks, and safe CMS publishing.
 <br />
 
 ## 📝 <a name="note-taking"></a>Note Taking
